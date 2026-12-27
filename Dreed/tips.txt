@@ -1,0 +1,10 @@
+WELCOME TO DREED
+
+Some helpful tips:
+After starting the game, set up the windows by clicking the top of them so that "dreed" is on top of "base"
+You will have to do this when resuming and after dying
+When paused, type "hp" to see your remaining health
+If you die, it may be best to press x and restart the game or you may get "softlocked" if 
+you end up in a room that you cant leave.
+Try listening to my stolen soundtrack as well.
+Made by Nick.
